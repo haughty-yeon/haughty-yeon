@@ -27,38 +27,7 @@ I’m a researcher and builder working at the intersection of **computer vision,
 | **AI Systems** | Connecting models, tools, and people into helpful workflows |
 | **Research** | Reproducibility, thoughtful evaluation, and clear communication |
 
-## 📌 Selected projects
 
-<table>
-<tr>
-<td width="50%">
-
-### [Cervical Spine Fracture Detection](https://github.com/haughty-yeon/Cervical-Spine-Fracture-Detection-Conference)
-Medical imaging research with deep learning and careful evaluation.
-
-</td>
-<td width="50%">
-
-### [Student Research Symposium](https://github.com/haughty-yeon/Student-Research-Led-Learning-Symposium)
-Research communication, experiments, and lessons learned in public.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### [Summer Undergraduate Research](https://github.com/haughty-yeon/Summer-Undergraduate-Research-Fellowship)
-Hands-on work across medical imaging, Kaggle, and model building.
-
-</td>
-<td width="50%">
-
-### [SURF Preparation](https://github.com/haughty-yeon/SURF-Preparation-Stage)
-Notes and foundations from the beginning of my research journey.
-
-</td>
-</tr>
-</table>
 
 ## 🧰 Tools I use
 
