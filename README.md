@@ -6,7 +6,7 @@
 
 *Turning complex problems into clear, useful systems.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-haughty--yeon-181717?style=flat-square&logo=github)](https://github.com/haughty-yeon) [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin)](www.linkedin.com/in/doyeon-kim-9380b71a2) [![Email](https://img.shields.io/badge/Email-say%20hello-EA4335?style=flat-square&logo=gmail)](mailto:0101skdi@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-haughty--yeon-181717?style=flat-square&logo=github)](https://github.com/haughty-yeon) [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/doyeon-kim-9380b71a2/) [![Email](https://img.shields.io/badge/Email-say%20hello-EA4335?style=flat-square&logo=gmail)](mailto:0101skdi@gmail.com)
 
 </div>
 
